@@ -1,6 +1,19 @@
+const arabic = document.documentElement.lang === 'ar';
 const flow = document.querySelector('.flow');
 const network = document.querySelector('.connection');
-const states = {
+
+const states = arabic ? {
+  offline: {
+    sync: 'قيد الانتظار',
+    office: 'بانتظار البيانات',
+    caption: 'تظل عملية البيع محفوظة على الجهاز حتى تتم مزامنتها. ويمكن مواصلة البيع دون اتصال.',
+  },
+  online: {
+    sync: 'تم الإرسال',
+    office: 'تم التحديث',
+    caption: 'عند عودة الاتصال، تُرسل عملية البيع المحفوظة وتظهر في تقارير لوحة الإدارة.',
+  },
+} : {
   offline: {
     sync: 'Queued',
     office: 'Waiting',
@@ -34,6 +47,7 @@ network.addEventListener('click', (event) => {
 const filters = document.querySelector('.filters');
 const projects = [...document.querySelectorAll('.project')];
 const projectCount = document.querySelector('#project-count');
+const numberFormat = new Intl.NumberFormat(arabic ? 'ar-EG' : 'en');
 
 filters.hidden = false;
 filters.addEventListener('click', (event) => {
@@ -50,7 +64,10 @@ filters.addEventListener('click', (event) => {
   }
 
   const count = projects.filter((project) => !project.hidden).length;
-  projectCount.textContent = count + (count === 1 ? ' project shown' : ' projects shown');
+  const formatted = numberFormat.format(count);
+  projectCount.textContent = arabic
+    ? 'عدد المشاريع المعروضة: ' + formatted
+    : formatted + (count === 1 ? ' project shown' : ' projects shown');
 });
 
 document.querySelector('.solutions').addEventListener('click', (event) => {
@@ -59,3 +76,14 @@ document.querySelector('.solutions').addEventListener('click', (event) => {
     filters.querySelector('[data-filter="all"]').click();
   }
 });
+
+const languageSwitch = document.querySelector('[data-language-switch]');
+const otherLanguage = new URL(languageSwitch.href);
+
+function syncLanguageLink() {
+  otherLanguage.hash = window.location.hash;
+  languageSwitch.href = otherLanguage.href;
+}
+
+syncLanguageLink();
+window.addEventListener('hashchange', syncLanguageLink);

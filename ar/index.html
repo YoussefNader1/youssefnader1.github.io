@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8fafc">
+  <meta name="description" content="ريلاي فريم تعرض حلولًا برمجية لإدارة الأعمال، وتطبيقات تعمل دون إنترنت، ومواقع بالعربية والإنجليزية.">
+  <title>ريلاي فريم — برمجيات تواكب عملك</title>
+  <link rel="canonical" href="https://youssefnader1.github.io/ar/">
+  <link rel="alternate" hreflang="en" href="https://youssefnader1.github.io/">
+  <link rel="alternate" hreflang="ar" href="https://youssefnader1.github.io/ar/">
+  <link rel="alternate" hreflang="x-default" href="https://youssefnader1.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Relayframe">
+  <meta property="og:title" content="ريلاي فريم — برمجيات تواكب عملك">
+  <meta property="og:description" content="تعرّف على مشاريع حقيقية لإدارة الأعمال والعمل دون إنترنت ومواقع بالعربية والإنجليزية، وناقش التعديلات التي تحتاجها.">
+  <meta property="og:url" content="https://youssefnader1.github.io/ar/">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:image" content="https://youssefnader1.github.io/assets/relayframe-preview-ar.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="الصفحة العربية لريلاي فريم وفيها مثال تفاعلي للبيع دون إنترنت.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../site.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="#top" lang="en" dir="ltr"><span class="brand-mark" aria-hidden="true"></span>Relay<span>frame</span></a>
+      <nav class="main-nav" aria-label="التنقل الرئيسي">
+        <a href="#work">المشاريع</a>
+        <a href="#engineering">طريقة العمل</a>
+        <a href="#contact">تواصل</a>
+      </nav>
+      <nav class="language-nav" aria-label="اختيار اللغة">
+        <span lang="ar" aria-current="page">العربية</span>
+        <a href="../" lang="en" hreflang="en" data-language-switch>English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="hero-wrap">
+      <section class="hero shell" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="label person"><span></span> هندسة البرمجيات · القاهرة، مصر</p>
+          <h1 id="hero-title">برمجيات<br><em>تواكب عملك.</em></h1>
+          <p class="hero-intro">أدوات مخصصة لفريقك، وتطبيقات تعمل دون إنترنت، ومواقع بالعربية والإنجليزية.</p>
+          <div class="actions">
+            <a class="button primary" href="#work">شاهد المشاريع <span aria-hidden="true">↓</span></a>
+            <a class="button secondary" href="#contact">ناقش احتياجاتك <span class="arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <section class="flow" data-connection="offline" aria-labelledby="flow-title">
+          <div class="flow-head">
+            <p class="label"><bdi lang="en">Universal POS</bdi> · مزامنة مخطط لها</p>
+            <h2 id="flow-title">ماذا يحدث إذا انقطع الإنترنت؟</h2>
+            <div class="connection" role="group" aria-label="محاكاة الاتصال بالإنترنت" hidden>
+              <button type="button" data-network="offline" aria-pressed="true">دون اتصال</button>
+              <button type="button" data-network="online" aria-pressed="false">متصل</button>
+            </div>
+          </div>
+          <ol class="flow-steps">
+            <li>
+              <span class="step-number" aria-hidden="true">١</span>
+              <div><strong>إتمام البيع</strong><small>حفظ عملية البيع على الجهاز في <bdi lang="en">SQLite</bdi></small></div>
+              <span class="flow-state">تم الحفظ</span>
+            </li>
+            <li>
+              <span class="step-number" aria-hidden="true">٢</span>
+              <div><strong>المزامنة في الخلفية</strong><small>إرسال عمليات البيع عند عودة الاتصال</small></div>
+              <span class="flow-state" id="sync-state">قيد الانتظار</span>
+            </li>
+            <li>
+              <span class="step-number" aria-hidden="true">٣</span>
+              <div><strong>لوحة الإدارة</strong><small>تقارير الفروع عبر <bdi lang="en">PostgreSQL</bdi></small></div>
+              <span class="flow-state" id="office-state">بانتظار البيانات</span>
+            </li>
+          </ol>
+          <p class="flow-caption" id="flow-caption" role="status">تظل عملية البيع محفوظة على الجهاز حتى تتم مزامنتها. ويمكن مواصلة البيع دون اتصال.</p>
+        </section>
+      </section>
+    </div>
+
+    <nav class="solutions shell" aria-label="استكشف الحلول">
+      <a href="#cgenius"><strong>أنظمة إدارة الأعمال</strong><small>الرواتب والحضور ومتابعة عمل الفرق</small><span class="arrow" aria-hidden="true">↘</span></a>
+      <a href="#universal-pos"><strong>تطبيقات تعمل دون إنترنت</strong><small>البيع والعمل الميداني أثناء انقطاع الاتصال</small><span class="arrow" aria-hidden="true">↘</span></a>
+      <a href="#egypt-capital-tours"><strong>مواقع ثنائية اللغة</strong><small>مواقع للعملاء بالعربية والإنجليزية</small><span class="arrow" aria-hidden="true">↘</span></a>
+    </nav>
+
+    <section class="work shell" id="work" aria-labelledby="work-title">
+      <header class="section-head">
+        <div>
+          <p class="label">معرض المشاريع</p>
+          <h2 id="work-title">مشاريع من واقع العمل.</h2>
+        </div>
+        <p>تعرّف على المشكلة التي يعالجها كل مشروع، وكيف يعمل، وما يمكنك استكشافه اليوم.</p>
+      </header>
+
+      <div class="filters" role="group" aria-label="تصفية المشاريع" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">كل المشاريع</button>
+        <button type="button" data-filter="live" aria-pressed="false">موقع منشور</button>
+        <button type="button" data-filter="application" aria-pressed="false">التطبيقات</button>
+        <button type="button" data-filter="planning" aria-pressed="false">قيد التخطيط</button>
+      </div>
+      <p class="visually-hidden" id="project-count" role="status"></p>
+
+      <div class="project-grid">
+        <article class="project featured" id="universal-pos" data-stage="application">
+          <a class="shot pos-shot" href="../assets/universal-pos-ar.jpg" aria-label="افتح لقطة شاشة نظام نقاط البيع بالحجم الكامل">
+            <img src="../assets/universal-pos-ar.jpg" alt="واجهة نظام نقاط البيع بالعربية باستخدام بيانات تجريبية" loading="lazy" decoding="async">
+          </a>
+          <div class="project-body">
+            <p class="status warm">قيد التطوير · بيانات تجريبية</p>
+            <h3><bdi lang="en">Universal POS</bdi></h3>
+            <p class="problem"><strong>المشكلة</strong> انقطاع الاتصال قد يوقف البيع ويطيل طوابير الانتظار.</p>
+            <p>نظام نقاط بيع لقراءة الباركود وإتمام المبيعات النقدية والمرتجعات وإعداد تقارير الصندوق. تُحفظ المبيعات على الجهاز باستخدام <bdi lang="en">SQLite</bdi>، ومزامنة الفروع جزء من الخطة.</p>
+            <ul class="stack" aria-label="التقنيات"><li dir="ltr">Electron</li><li dir="ltr">React</li><li dir="ltr">.NET</li><li dir="ltr">SQLite</li></ul>
+            <p class="project-links">
+              <a href="../assets/universal-pos-ar.jpg">شاهد لقطة شاشة التطبيق <span class="arrow" aria-hidden="true">↗</span></a>
+              <a href="https://github.com/YoussefNader1/universal-pos/tree/develop">مستودع التطوير · يتطلب صلاحية <span class="arrow" aria-hidden="true">↗</span></a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project featured" id="egypt-capital-tours" data-stage="live">
+          <a class="shot" href="https://egyptcapitaltours.com/ar/" aria-label="زر الموقع العربي لإيجيبت كابيتال تورز">
+            <img src="../assets/egypt-capital-tours-ar.jpg" alt="الصفحة العربية المنشورة لإيجيبت كابيتال تورز، وفيها صورة لأبي الهول وروابط للرحلات وخدمات النقل" loading="lazy" decoding="async">
+          </a>
+          <div class="project-body">
+            <p class="status live"><span></span> موقع منشور</p>
+            <h3>إيجيبت كابيتال تورز</h3>
+            <p class="problem"><strong>المشكلة</strong> يحتاج المسافر إلى مكان واحد للعثور على رحلة وطلب سيارة خاصة.</p>
+            <p>موقع بالعربية والإنجليزية لعرض باقات السفر والرحلات اليومية وخدمات النقل الخاص، مع إمكانية طلب سيارة مباشرة.</p>
+            <p class="project-links">
+              <a href="https://egyptcapitaltours.com/ar/">زر الموقع <span class="arrow" aria-hidden="true">↗</span></a>
+              <a href="https://github.com/YoussefNader1/egyptcapitaltours-site">المستودع · يتطلب صلاحية <span class="arrow" aria-hidden="true">↗</span></a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project" id="cgenius" data-stage="application">
+          <div class="project-body">
+            <p class="status">مشروع داخلي من شركة <bdi lang="en">EI Labs</bdi></p>
+            <h3><bdi lang="en">CGenius</bdi></h3>
+            <p class="problem"><strong>المشكلة</strong> تحتاج فرق العمل إلى مكان واحد لإدارة الوقت وشؤون الموظفين والمشاريع.</p>
+            <p>منصة داخلية من تطوير شركة <bdi lang="en">EI Labs</bdi>، حيث أساهم في تطوير الخادم وواجهة الويب لإدارة الرواتب والحضور وسجلات الساعات والمشاريع.</p>
+            <ul class="stack" aria-label="التقنيات"><li dir="ltr">ASP.NET Core</li><li dir="ltr">React</li><li dir="ltr">PrimeReact</li></ul>
+            <p class="project-links"><a href="https://www.linkedin.com/company/ei-labssa/"><bdi lang="en">EI Labs</bdi> على لينكدإن <span class="arrow" aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+
+        <article class="project" id="high" data-stage="application">
+          <div class="project-body">
+            <p class="status">منصة ويب · تنظيم العمل التطوعي</p>
+            <h3><bdi lang="en">HIGH</bdi></h3>
+            <p class="problem"><strong>المشكلة</strong> تحتاج فرق التطوع إلى تنسيق برامج الخدمة بلغتين.</p>
+            <p>منصة ثنائية اللغة لتخطيط أسابيع الخدمة التطوعية في مصر. ويستكشف مشروع <bdi lang="en">HIGH-ABP</bdi> بنية متعددة الطبقات تفصل مجالات العمل بوضوح.</p>
+            <ul class="stack" aria-label="التقنيات"><li dir="ltr">ASP.NET Core</li><li dir="ltr">React</li><li dir="ltr">ABP</li></ul>
+            <p class="project-links">
+              <a href="https://github.com/YoussefNader1/HIGH"><bdi lang="en">HIGH</bdi> · يتطلب صلاحية <span class="arrow" aria-hidden="true">↗</span></a>
+              <a href="https://github.com/YoussefNader1/HIGH-ABP"><bdi lang="en">HIGH-ABP</bdi> · يتطلب صلاحية <span class="arrow" aria-hidden="true">↗</span></a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project" id="high-collect" data-stage="application">
+          <a class="shot mobile-shot" href="../assets/high-collect-ar.png" aria-label="افتح لقطة شاشة تطبيق جمع البيانات بالحجم الكامل">
+            <img src="../assets/high-collect-ar.png" alt="نماذج الزيارات التطوعية في واجهة HIGH Collect بالعربية" loading="lazy" decoding="async">
+          </a>
+          <div class="project-body">
+            <p class="status">تطبيق هاتف · عمل ميداني دون إنترنت</p>
+            <h3><bdi lang="en">HIGH Collect</bdi></h3>
+            <p class="problem"><strong>المشكلة</strong> يحتاج المتطوعون إلى تسجيل المعلومات الميدانية في أماكن ضعيفة التغطية.</p>
+            <p>تطبيق هاتف مستقل يتيح للمتطوعين ملء النماذج الميدانية بالعربية والإنجليزية دون اتصال.</p>
+            <ul class="stack" aria-label="التقنيات"><li dir="ltr">React Native</li><li dir="ltr">Expo</li></ul>
+            <p class="project-links"><a href="https://github.com/YoussefNader1/HIGH-Mobile"><bdi lang="en">HIGH-Mobile</bdi> · يتطلب صلاحية <span class="arrow" aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+
+        <article class="project lunch" id="lunch-splitter" data-stage="application">
+          <a class="shot mobile-shot" href="../assets/lunch-splitter-demo.jpg" aria-label="افتح لقطة شاشة طلب الغداء التجريبي بالحجم الكامل">
+            <img src="../assets/lunch-splitter-demo.jpg" alt="لقطة من واجهة التطبيق بالإنجليزية تعرض مثالًا لتقسيم ٣٦٠ جنيهًا بين ثلاثة زملاء" loading="lazy" decoding="async">
+          </a>
+          <div class="project-body">
+            <p class="status">تطبيق هاتف · طلبات الغداء في المكتب</p>
+            <h3><bdi lang="en">Lunch Splitter</bdi></h3>
+            <p class="problem"><strong>المشكلة</strong> في طلبات الغداء الجماعية، يتولى شخص واحد الحساب ومتابعة من دفع.</p>
+            <p>يجمع التطبيق طلبات الزملاء، ويحسب حصة كل شخص، ويتابع المدفوعات. تُحفظ الطلبات على الهاتف ويمكن إرسال تفاصيل كل حصة عبر واتساب.</p>
+            <figure class="split-example">
+              <figcaption class="label">مثال على تقسيم الحساب</figcaption>
+              <dl>
+                <div><dt>٣ طلبات متساوية</dt><dd>٣٦٠ جنيهًا</dd></div>
+                <div><dt>حصة كل شخص</dt><dd>١٢٠ جنيهًا</dd></div>
+              </dl>
+            </figure>
+            <ul class="stack" aria-label="التقنيات"><li dir="ltr">React Native</li><li dir="ltr">Expo</li><li>تخزين محلي</li></ul>
+            <p class="project-links"><a href="https://github.com/YoussefNader1/Food">مستودع <bdi lang="en">Food</bdi> · يتطلب صلاحية <span class="arrow" aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+
+        <article class="project planning-project" id="tourism-transport" data-stage="planning">
+          <div class="project-body">
+            <p class="status warm">قيد التخطيط · إدارة النقل</p>
+            <h3>منصة النقل السياحي</h3>
+            <p class="problem"><strong>المشكلة</strong> يحتاج منسّقو النقل إلى ربط الحجوزات بالمركبات المتاحة.</p>
+            <p>تصميم مقترح لمنصة تغطي الحجوزات وتخصيص المركبات وتنسيق الرحلات في قطاع النقل السياحي.</p>
+            <ul class="stack" aria-label="التقنيات المقترحة"><li dir="ltr">.NET</li><li dir="ltr">ABP</li></ul>
+            <p class="project-links"><a href="https://github.com/YoussefNader1/tourism-transport-platform">مستودع التخطيط · يتطلب صلاحية <span class="arrow" aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+      </div>
+
+      <div class="public-code">
+        <h3>مستودعات عامة</h3>
+        <ul>
+          <li><a href="https://github.com/YoussefNader1/Problem-Corner"><bdi lang="en">Problem Corner</bdi> <span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/YoussefNader1/Airline-Price-Prediction">توقّع أسعار الطيران <span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/YoussefNader1/Signature-Object-Detection">اكتشاف التوقيعات <span class="arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="engineering shell" id="engineering" aria-labelledby="engineering-title">
+      <header class="section-head">
+        <div>
+          <p class="label">طريقة العمل</p>
+          <h2 id="engineering-title">برمجيات قابلة للتوسع.</h2>
+        </div>
+      </header>
+      <div class="principles">
+        <article>
+          <h3>افصل مجالات العمل</h3>
+          <p>نظّم الرواتب والحضور والمشاريع في وحدات مستقلة تتواصل عبر واجهات واضحة.</p>
+        </article>
+        <article>
+          <h3>حافظ على سير العمل</h3>
+          <p>احفظ المبيعات والنماذج على الجهاز عند ضعف الاتصال، وزامنها في الخلفية عند عودته.</p>
+        </article>
+        <article>
+          <h3>اختبر خطوات العمل</h3>
+          <p>استخدم <bdi lang="en">xUnit</bdi> لاختبار الخادم، و<bdi lang="en">Vitest</bdi> للويب، واختبارات شاملة لمسارات البيع.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact shell" id="contact" aria-labelledby="contact-title">
+      <div class="contact-inner">
+        <div>
+          <p class="label">برمجيات مخصصة</p>
+          <h2 id="contact-title">حل يناسب طريقة عملك.</h2>
+          <p>خصّص الشاشات أو القواعد أو التقارير أو الربط مع الأنظمة أو دعم اللغات بحسب احتياجات فريقك.</p>
+          <div class="actions">
+            <a class="button primary" href="mailto:youssefnadermichel@gmail.com?subject=%D9%85%D9%86%D8%A7%D9%82%D8%B4%D8%A9%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D9%85%D8%B9%20Relayframe&amp;body=%D9%85%D8%A7%20%D8%A7%D9%84%D8%B9%D9%85%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AA%D9%8A%20%D8%AA%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AA%D8%AD%D8%B3%D9%8A%D9%86%D9%87%D8%A7%D8%9F%0D%0A%0D%0A%D9%85%D8%A7%20%D8%A7%D9%84%D8%A3%D8%AF%D9%88%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D9%8A%20%D8%AA%D8%B3%D8%AA%D8%AE%D8%AF%D9%85%D9%87%D8%A7%20%D8%A7%D9%84%D8%A2%D9%86%D8%9F%0D%0A%0D%0A%D9%83%D9%8A%D9%81%20%D8%AA%D8%B5%D9%81%20%D8%A7%D9%84%D9%86%D8%AA%D9%8A%D8%AC%D8%A9%20%D8%A7%D9%84%D8%AA%D9%8A%20%D8%AA%D8%B1%D9%8A%D8%AF%D9%87%D8%A7%D8%9F%0D%0A">ناقش التعديلات المطلوبة <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="https://www.linkedin.com/in/youssef-nader-958350215/">لينكدإن <span class="arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <ol class="customization" aria-label="خطوات التخصيص">
+          <li><strong>افهم طريقة العمل</strong><small>وضّح الأدوات المستخدمة ومن يستخدمها وأين تظهر المشكلة.</small></li>
+          <li><strong>حدّد أول تعديل</strong><small>اتفق على الشاشات أو القواعد أو الأنظمة المطلوب ربطها أولًا.</small></li>
+          <li><strong>نفّذ واختبر</strong><small>اختبر التعديل بمواقف من العمل الفعلي.</small></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <p><bdi lang="en">Relayframe</bdi> · هندسة البرمجيات</p>
+    <a href="https://github.com/YoussefNader1"><bdi lang="en">GitHub</bdi> <span class="arrow" aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>

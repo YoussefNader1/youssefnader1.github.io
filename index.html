@@ -3,11 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#141512">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8fafc">
   <meta name="description" content="Relayframe showcases practical software engineering for business operations. Explore business platforms, offline-first software, and public web projects.">
   <title>Relayframe — Software that keeps up</title>
   <link rel="canonical" href="https://youssefnader1.github.io/">
+  <link rel="alternate" hreflang="en" href="https://youssefnader1.github.io/">
+  <link rel="alternate" hreflang="ar" href="https://youssefnader1.github.io/ar/">
+  <link rel="alternate" hreflang="x-default" href="https://youssefnader1.github.io/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ar_EG">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Relayframe">
   <meta property="og:title" content="Relayframe — Software that keeps up">
@@ -26,58 +31,64 @@
   <header class="masthead">
     <div class="shell masthead-inner">
       <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>Relay<span>frame</span></a>
-      <nav aria-label="Main">
+      <nav class="main-nav" aria-label="Main">
         <a href="#work">Work</a>
         <a href="#engineering">Engineering</a>
         <a href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+      <nav class="language-nav" aria-label="Choose language">
+        <span lang="en" aria-current="page">English</span>
+        <a href="./ar/" lang="ar" hreflang="ar" data-language-switch>العربية</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero shell" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="label person"><span></span> Software engineering · Cairo, Egypt</p>
-        <h1 id="hero-title">Software that<br><em>keeps up.</em></h1>
-        <p class="hero-intro">Custom business platforms, offline-first apps, and bilingual websites for teams that run stores, coordinate field work, or serve customers online.</p>
-        <div class="actions">
-          <a class="button primary" href="#work">See project examples <span aria-hidden="true">↓</span></a>
-          <a class="button secondary" href="#contact">Discuss your workflow <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-
-      <section class="flow" data-connection="offline" aria-labelledby="flow-title">
-        <div class="flow-head">
-          <div>
-            <p class="label">Universal POS · Planned sync</p>
-            <h2 id="flow-title">What if the internet drops?</h2>
-          </div>
-          <div class="connection" role="group" aria-label="Simulate network connection" hidden>
-            <button type="button" data-network="offline" aria-pressed="true">Offline</button>
-            <button type="button" data-network="online" aria-pressed="false">Online</button>
+    <div class="hero-wrap">
+      <section class="hero shell" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="label person"><span></span> Software engineering · Cairo, Egypt</p>
+          <h1 id="hero-title">Software that<br><em>keeps up.</em></h1>
+          <p class="hero-intro">Custom tools for your team, apps that work offline, and websites in English and Arabic.</p>
+          <div class="actions">
+            <a class="button primary" href="#work">See project examples <span aria-hidden="true">↓</span></a>
+            <a class="button secondary" href="#contact">Discuss your workflow <span aria-hidden="true">↗</span></a>
           </div>
         </div>
 
-        <ol class="flow-steps">
-          <li>
-            <span class="step-number" aria-hidden="true">01</span>
-            <div><strong>Checkout</strong><small>Save the sale locally in SQLite</small></div>
-            <span class="flow-state">Saved</span>
-          </li>
-          <li>
-            <span class="step-number" aria-hidden="true">02</span>
-            <div><strong>Background sync</strong><small>Send sales when the network returns</small></div>
-            <span class="flow-state" id="sync-state">Queued</span>
-          </li>
-          <li>
-            <span class="step-number" aria-hidden="true">03</span>
-            <div><strong>Back office</strong><small>Report across stores in PostgreSQL</small></div>
-            <span class="flow-state" id="office-state">Waiting</span>
-          </li>
-        </ol>
-        <p class="flow-caption" id="flow-caption" role="status">The sale stays on the register until it can sync. Checkout can continue offline.</p>
+        <section class="flow" data-connection="offline" aria-labelledby="flow-title">
+          <div class="flow-head">
+            <div>
+              <p class="label">Universal POS · Planned sync</p>
+              <h2 id="flow-title">What if the internet drops?</h2>
+            </div>
+            <div class="connection" role="group" aria-label="Simulate network connection" hidden>
+              <button type="button" data-network="offline" aria-pressed="true">Offline</button>
+              <button type="button" data-network="online" aria-pressed="false">Online</button>
+            </div>
+          </div>
+
+          <ol class="flow-steps">
+            <li>
+              <span class="step-number" aria-hidden="true">01</span>
+              <div><strong>Checkout</strong><small>Save the sale locally in SQLite</small></div>
+              <span class="flow-state">Saved</span>
+            </li>
+            <li>
+              <span class="step-number" aria-hidden="true">02</span>
+              <div><strong>Background sync</strong><small>Send sales when the network returns</small></div>
+              <span class="flow-state" id="sync-state">Queued</span>
+            </li>
+            <li>
+              <span class="step-number" aria-hidden="true">03</span>
+              <div><strong>Back office</strong><small>Report across stores in PostgreSQL</small></div>
+              <span class="flow-state" id="office-state">Waiting</span>
+            </li>
+          </ol>
+          <p class="flow-caption" id="flow-caption" role="status">The sale stays on the register until it can sync. Checkout can continue offline.</p>
+        </section>
       </section>
-    </section>
+    </div>
 
     <nav class="solutions shell" aria-label="Explore solutions">
       <a href="#cgenius"><strong>Business platforms</strong><small>Payroll, attendance, and team workflows</small><span aria-hidden="true">↘</span></a>
@@ -136,12 +147,12 @@
 
         <article class="project" id="cgenius" data-stage="application">
           <div class="project-body">
-            <p class="status">Company work · Internal platform</p>
+            <p class="status">Company work · EI Labs</p>
             <h3>CGenius</h3>
             <p class="problem"><strong>Problem</strong> Staff need one place for time, people, and project work.</p>
-            <p>I contribute to the CGenius.Services backend and CGenius.Web frontend for payroll, attendance, timesheets, and project management at Consultancy Group.</p>
+            <p>CGenius is an internal platform developed by EI Labs. I contribute to its backend and web app for payroll, attendance, timesheets, and project management.</p>
             <ul class="stack" aria-label="Technologies"><li>ASP.NET Core</li><li>React</li><li>PrimeReact</li></ul>
-            <p class="project-links"><a href="https://cg.com.sa/">Consultancy Group <span aria-hidden="true">↗</span></a></p>
+            <p class="project-links"><a href="https://www.linkedin.com/company/ei-labssa/">EI Labs on LinkedIn <span aria-hidden="true">↗</span></a></p>
           </div>
         </article>
 
@@ -160,6 +171,9 @@
         </article>
 
         <article class="project" id="high-collect" data-stage="application">
+          <a class="shot mobile-shot" href="./assets/high-collect-en.png" aria-label="Open the full-size HIGH Collect demo screenshot">
+            <img src="./assets/high-collect-en.png" alt="HIGH Collect confirming that a sample visit was uploaded" loading="lazy" decoding="async">
+          </a>
           <div class="project-body">
             <p class="status">Mobile app · Offline field work</p>
             <h3>HIGH Collect</h3>
@@ -171,6 +185,9 @@
         </article>
 
         <article class="project lunch" id="lunch-splitter" data-stage="application">
+          <a class="shot mobile-shot" href="./assets/lunch-splitter-demo.jpg" aria-label="Open the full-size Lunch Splitter sample order screenshot">
+            <img src="./assets/lunch-splitter-demo.jpg" alt="Lunch Splitter showing a sample order of 360 Egyptian pounds split between three coworkers" loading="lazy" decoding="async">
+          </a>
           <div class="project-body">
             <p class="status">Mobile app · Office lunch</p>
             <h3>Lunch Splitter</h3>
