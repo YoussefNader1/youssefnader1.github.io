@@ -57,6 +57,7 @@ filters.addEventListener('click', (event) => {
   const filter = button.dataset.filter;
   for (const project of projects) {
     project.hidden = filter !== 'all' && project.dataset.stage !== filter;
+    if (project.hidden) project.querySelector('video')?.pause();
   }
 
   for (const option of filters.querySelectorAll('button')) {
@@ -76,6 +77,29 @@ document.querySelector('.services').addEventListener('click', (event) => {
     filters.querySelector('[data-filter="all"]').click();
   }
 });
+
+for (const video of document.querySelectorAll('.project-details video')) {
+  const details = video.closest('.project-details');
+  const summary = details.querySelector('summary');
+  let playOnOpen = false;
+
+  summary.addEventListener('click', () => {
+    playOnOpen = !details.open;
+  });
+
+  details.addEventListener('toggle', () => {
+    if (!details.open) {
+      video.pause();
+    } else if (playOnOpen) {
+      video.currentTime = 0;
+      video.play().catch(() => {
+        // Leave the native controls available if playback is blocked.
+      });
+    }
+
+    playOnOpen = false;
+  });
+}
 
 const languageSwitch = document.querySelector('[data-language-switch]');
 const otherLanguage = new URL(languageSwitch.href);
