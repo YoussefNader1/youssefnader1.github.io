@@ -70,8 +70,8 @@ filters.addEventListener('click', (event) => {
     : formatted + (count === 1 ? ' project shown' : ' projects shown');
 });
 
-document.querySelector('.solutions').addEventListener('click', (event) => {
-  const link = event.target.closest('a');
+document.querySelector('.services').addEventListener('click', (event) => {
+  const link = event.target.closest('[data-project-link]');
   if (link && document.getElementById(link.hash.slice(1))?.hidden) {
     filters.querySelector('[data-filter="all"]').click();
   }

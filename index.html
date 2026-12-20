@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#e8f1f0">
+  <meta name="theme-color" content="#e7eef6">
   <meta name="description" content="Relayframe showcases practical software engineering for business operations. Explore business platforms, offline-first software, and public web projects.">
   <title>Relayframe — Software that keeps up</title>
   <link rel="canonical" href="https://youssefnader1.github.io/">
@@ -43,6 +43,7 @@
         </button>
       </div>
       <nav class="main-nav" aria-label="Main">
+        <a href="#services">Services</a>
         <a href="#work">Work</a>
         <a href="#engineering">Engineering</a>
         <a href="#contact">Contact <span aria-hidden="true">↗</span></a>
@@ -58,7 +59,7 @@
           <h1 id="hero-title">Software that<br><em>keeps up.</em></h1>
           <p class="hero-intro">Custom tools for your team, apps that work offline, and websites in English and Arabic.</p>
           <div class="actions">
-            <a class="button primary" href="#work">See project examples <span aria-hidden="true">↓</span></a>
+            <a class="button primary" href="#services">Explore services <span aria-hidden="true">↓</span></a>
             <a class="button secondary" href="#contact">Discuss your workflow <span aria-hidden="true">↗</span></a>
           </div>
         </div>
@@ -97,11 +98,82 @@
       </section>
     </div>
 
-    <nav class="solutions shell" aria-label="Explore solutions">
-      <a href="#cgenius"><strong>Business platforms</strong><small>Payroll, attendance, and team workflows</small><span aria-hidden="true">↘</span></a>
-      <a href="#universal-pos"><strong>Offline-first apps</strong><small>Checkout and field work without a connection</small><span aria-hidden="true">↘</span></a>
-      <a href="#egypt-capital-tours"><strong>Bilingual websites</strong><small>Customer-facing sites in English and Arabic</small><span aria-hidden="true">↘</span></a>
-    </nav>
+    <section class="services shell" id="services" aria-labelledby="services-title">
+      <header class="section-head">
+        <h2 id="services-title">Services</h2>
+        <p>Build a new tool or adapt an existing workflow. See what can be tailored to your team and explore the related work.</p>
+      </header>
+      <div class="service-grid">
+        <article class="service" id="business-platforms">
+          <h3>Business platforms</h3>
+          <p>Bring team operations and reporting into one workspace.</p>
+          <ul>
+            <li>Internal portals for attendance, timesheets, and project tracking.</li>
+            <li>Approval workflows with permissions for staff and managers.</li>
+            <li>Dashboards, reports, and exports for day-to-day decisions.</li>
+          </ul>
+          <details class="service-details">
+            <summary>What can be customized?</summary>
+            <p>Keep your approval steps, decide who can view or update records, and tailor the reports to the information your team needs.</p>
+          </details>
+          <div class="service-links">
+            <a href="#cgenius" data-project-link>See the CGenius case <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+
+        <article class="service" id="offline-apps">
+          <h3>Offline apps and point of sale</h3>
+          <p>Keep checkout and field data collection moving where connections are unreliable.</p>
+          <ul>
+            <li>Desktop registers for barcode lookup, sales, and returns.</li>
+            <li>Mobile forms that save drafts and records on the device.</li>
+            <li>Sync designs with retries and clear upload status.</li>
+          </ul>
+          <details class="service-details">
+            <summary>What can be customized?</summary>
+            <p>Choose which tasks run offline, what syncs when the device reconnects, and how users review and retry failed uploads.</p>
+          </details>
+          <div class="service-links">
+            <a href="#universal-pos" data-project-link>See Universal POS <span aria-hidden="true">↓</span></a>
+            <a href="#high-collect" data-project-link>See HIGH Collect <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+
+        <article class="service" id="bilingual-websites">
+          <h3>Bilingual websites</h3>
+          <p>Help customers find information and send a request in their language, on a phone or desktop.</p>
+          <ul>
+            <li>English and Arabic pages with right-to-left Arabic layouts.</li>
+            <li>Service pages, catalogs, and project portfolios.</li>
+            <li>Inquiry forms or links to your existing contact channels.</li>
+          </ul>
+          <details class="service-details">
+            <summary>What can be customized?</summary>
+            <p>Adapt the navigation, content, and inquiry form to what customers look for and how your team handles requests.</p>
+          </details>
+          <div class="service-links">
+            <a href="#egypt-capital-tours" data-project-link>See Egypt Capital Tours <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+
+        <article class="service" id="system-design">
+          <h3>System design and integrations</h3>
+          <p>Plan a new platform or connect the tools you already use around a shared workflow.</p>
+          <ul>
+            <li>Workflow mapping, data models, and clear module boundaries.</li>
+            <li>API contracts and connections between systems.</li>
+            <li>A phased delivery plan with scenarios to test before launch.</li>
+          </ul>
+          <details class="service-details">
+            <summary>What can be customized?</summary>
+            <p>Decide which workflow should ship first, how systems share data, and which real examples to use when validating the design.</p>
+          </details>
+          <div class="service-links">
+            <a href="#tourism-transport" data-project-link>See the transport platform plan <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
 
     <section class="work shell" id="work" aria-labelledby="work-title">
       <header class="section-head">
