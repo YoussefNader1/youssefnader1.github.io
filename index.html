@@ -24,8 +24,8 @@
   <meta property="og:image:alt" content="Relayframe homepage with the interactive Universal POS offline checkout example.">
   <meta name="twitter:card" content="summary_large_image">
   <script src="./theme.js?v=frosted"></script>
-  <link rel="stylesheet" href="./styles.css?v=frosted">
-  <script defer src="./site.js"></script>
+  <link rel="stylesheet" href="./styles.css?v=case-workflows">
+  <script defer src="./site.js?v=case-workflows"></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -203,6 +203,30 @@
             <p class="problem"><strong>Problem</strong> Connection drops can stall checkout.</p>
             <p>A desktop register for barcode lookup, cash sales, returns, and drawer reports. SQLite keeps sales local. Multi-branch sync is part of the architecture plan.</p>
             <ul class="stack" aria-label="Technologies"><li>Electron</li><li>React</li><li>.NET</li><li>SQLite</li></ul>
+            <details class="project-details">
+              <summary>Checkout details and cash-sale demo</summary>
+              <dl class="case-notes">
+                <div>
+                  <dt>What’s built</dt>
+                  <dd>The desktop register looks up products by barcode, records cash sales and returns, and keeps drawer reports. Sales are stored on the register in SQLite.</dd>
+                </div>
+                <div>
+                  <dt>Typical flow</dt>
+                  <dd>Look up or scan an item, review quantities, then confirm payment and the receipt. A cashier can open a completed sale to process a return.</dd>
+                </div>
+                <div>
+                  <dt>Next step</dt>
+                  <dd>Multi-branch synchronization is part of the architecture plan. The planned flow queues local sales and sends them to the back office after reconnection.</dd>
+                </div>
+              </dl>
+              <figure class="case-media">
+                <video width="1100" height="690" controls playsinline preload="none" poster="./assets/universal-pos-completed-sale.jpg" aria-label="A sample Universal POS cash sale with the change shown on screen">
+                  <source src="./assets/universal-pos-workflow.webm" type="video/webm">
+                  <a href="./assets/universal-pos-workflow.webm">Open the checkout recording</a>
+                </video>
+                <figcaption>Recorded on a demo register. Find an item by barcode, enter a cash payment, and see the change due.</figcaption>
+              </figure>
+            </details>
             <p class="project-links"><a href="./assets/universal-pos.jpg">View register screenshot <span aria-hidden="true">↗</span></a>
               <a href="https://github.com/YoussefNader1/universal-pos/tree/develop">Development repo · Access required <span aria-hidden="true">↗</span></a></p>
           </div>
@@ -217,6 +241,30 @@
             <h3>Egypt Capital Tours</h3>
             <p class="problem"><strong>Problem</strong> Travelers need one place to find trips and request a transfer.</p>
             <p>An English and Arabic website for browsing tour packages, day trips, and private transfers, with a direct ride request flow.</p>
+            <details class="project-details">
+              <summary>Project details and site walkthrough</summary>
+              <dl class="case-notes">
+                <div>
+                  <dt>What’s live</dt>
+                  <dd>Travelers can browse packages, day trips, and private transfers in English or Arabic on the public website.</dd>
+                </div>
+                <div>
+                  <dt>Typical flow</dt>
+                  <dd>Browse a package or transfer, switch to your preferred language, then open the ride request when you are ready to ask for a trip.</dd>
+                </div>
+                <div>
+                  <dt>Customization</dt>
+                  <dd>Service listings, navigation, language content, and the inquiry flow can fit the way an operator receives requests.</dd>
+                </div>
+              </dl>
+              <figure class="case-media">
+                <video width="1120" height="680" controls playsinline preload="none" poster="./assets/egypt-capital-tours.jpg" aria-label="Browse tour packages and switch to Arabic on the live travel site">
+                  <source src="./assets/egypt-capital-tours-workflow.webm" type="video/webm">
+                  <a href="./assets/egypt-capital-tours-workflow.webm">Open the workflow recording</a>
+                </video>
+                <figcaption>Recorded on the live site. Open the packages page, then switch to Arabic and stay on the same section.</figcaption>
+              </figure>
+            </details>
             <p class="project-links">
               <a href="https://egyptcapitaltours.com/">Visit live site <span aria-hidden="true">↗</span></a>
               <a href="https://github.com/YoussefNader1/egyptcapitaltours-site">Repo · Access required <span aria-hidden="true">↗</span></a>
@@ -231,6 +279,19 @@
             <p class="problem"><strong>Problem</strong> Staff need one place for time, people, and project work.</p>
             <p>CGenius is an internal platform developed by EI Labs. I contribute to its backend and web app for payroll, attendance, timesheets, and project management.</p>
             <ul class="stack" aria-label="Technologies"><li>ASP.NET Core</li><li>React</li><li>PrimeReact</li></ul>
+            <details class="project-details">
+              <summary>Company work details</summary>
+              <dl class="case-notes">
+                <div>
+                  <dt>Ownership</dt>
+                  <dd>CGenius is an internal product developed by EI Labs.</dd>
+                </div>
+                <div>
+                  <dt>Contribution</dt>
+                  <dd>My work spans its backend and web application across employee and project operations.</dd>
+                </div>
+              </dl>
+            </details>
             <p class="project-links"><a href="https://www.linkedin.com/company/ei-labssa/">EI Labs on LinkedIn <span aria-hidden="true">↗</span></a></p>
           </div>
         </article>
@@ -242,6 +303,23 @@
             <p class="problem"><strong>Problem</strong> Volunteer teams need to coordinate service weeks across two languages.</p>
             <p>A bilingual platform for planning volunteer service weeks in Egypt. HIGH-ABP explores a layered .NET foundation with explicit domain boundaries.</p>
             <ul class="stack" aria-label="Technologies"><li>ASP.NET Core</li><li>React</li><li>ABP</li></ul>
+            <details class="project-details">
+              <summary>Project details</summary>
+              <dl class="case-notes">
+                <div>
+                  <dt>What it does</dt>
+                  <dd>The web platform helps teams plan volunteer service weeks and communicate program information in English and Arabic.</dd>
+                </div>
+                <div>
+                  <dt>Related architecture</dt>
+                  <dd>HIGH-ABP explores a layered .NET design with explicit domain boundaries around volunteer operations.</dd>
+                </div>
+                <div>
+                  <dt>Typical flow</dt>
+                  <dd>Define a service week, organize the team’s activities, and make the plan available to the people coordinating it.</dd>
+                </div>
+              </dl>
+            </details>
             <p class="project-links">
               <a href="https://github.com/YoussefNader1/HIGH">HIGH repo · Access required <span aria-hidden="true">↗</span></a>
               <a href="https://github.com/YoussefNader1/HIGH-ABP">HIGH-ABP · Access required <span aria-hidden="true">↗</span></a>
@@ -259,6 +337,29 @@
             <p class="problem"><strong>Problem</strong> Volunteers need to record field information in places with weak coverage.</p>
             <p>A standalone mobile app that lets volunteers fill out English and Arabic field forms without a connection.</p>
             <ul class="stack" aria-label="Technologies"><li>React Native</li><li>Expo</li></ul>
+            <details class="project-details">
+              <summary>Project details and form workflow</summary>
+              <dl class="case-notes">
+                <div>
+                  <dt>What’s built</dt>
+                  <dd>Volunteers can fill in visit forms in Arabic or English and keep drafts on the phone during a connection drop.</dd>
+                </div>
+                <div>
+                  <dt>Typical flow</dt>
+                  <dd>Choose a form, save the visit on the device, then sync queued visits and check their upload status when connected.</dd>
+                </div>
+                <div>
+                  <dt>Customization</dt>
+                  <dd>Form fields, validation, and the information shown in the visit record can be adapted for different field teams.</dd>
+                </div>
+              </dl>
+              <figure class="case-media">
+                <a href="./assets/high-collect-forms-en.png">
+                  <img class="portrait-media" src="./assets/high-collect-forms-en.png" width="390" height="844" alt="HIGH Collect sample screen showing forms a volunteer can start on the device" loading="lazy" decoding="async">
+                </a>
+                <figcaption>The form picker and saved-visits screen show both ends of the field workflow.</figcaption>
+              </figure>
+            </details>
             <p class="project-links"><a href="https://github.com/YoussefNader1/HIGH-Mobile">HIGH-Mobile · Access required <span aria-hidden="true">↗</span></a></p>
           </div>
         </article>
@@ -279,15 +380,31 @@
                 <div><dt>Each person pays</dt><dd>EGP 120</dd></div>
               </dl>
             </figure>
-            <details class="demo">
-              <summary>Watch the app demo</summary>
-              <p>See the app split a sample lunch order and mark one teammate as paid.</p>
-              <video controls playsinline preload="none" poster="./assets/lunch-splitter-demo.jpg" aria-label="Lunch Splitter recording with sample data">
-                <source src="./assets/lunch-splitter-demo.webm" type="video/webm">
-                <a href="./assets/lunch-splitter-demo.webm">Open the demo recording</a>
-              </video>
-            </details>
             <ul class="stack" aria-label="Technologies"><li>React Native</li><li>Expo</li><li>Local storage</li></ul>
+            <details class="project-details">
+              <summary>Project details and payment demo</summary>
+              <dl class="case-notes">
+                <div>
+                  <dt>What’s built</dt>
+                  <dd>The app keeps group orders on the phone, calculates each person’s share, and tracks repayments.</dd>
+                </div>
+                <div>
+                  <dt>Typical flow</dt>
+                  <dd>Collect the items and participants, review the split, then mark each person as paid after they reimburse the payer.</dd>
+                </div>
+                <div>
+                  <dt>Sharing</dt>
+                  <dd>The app can share a person’s order summary through WhatsApp. The sample recording shows a local payment status change.</dd>
+                </div>
+              </dl>
+              <figure class="case-media">
+                <video class="portrait-media" width="420" height="800" controls playsinline preload="none" poster="./assets/lunch-splitter-demo.jpg" aria-label="Lunch Splitter sample order and repayment demo">
+                  <source src="./assets/lunch-splitter-demo.webm" type="video/webm">
+                  <a href="./assets/lunch-splitter-demo.webm">Open the workflow recording</a>
+                </video>
+                <figcaption>Recorded in the app with sample data. Review the lunch split and mark one teammate as paid.</figcaption>
+              </figure>
+            </details>
             <p class="project-links"><a href="https://github.com/YoussefNader1/Food">Food repo · Access required <span aria-hidden="true">↗</span></a></p>
           </div>
         </article>
@@ -299,6 +416,23 @@
             <p class="problem"><strong>Problem</strong> Dispatchers need to match bookings with available vehicles.</p>
             <p>A planned reservation and dispatch platform for tourism transport, covering booking, vehicle assignment, and dispatch workflows.</p>
             <ul class="stack" aria-label="Planned technologies"><li>.NET</li><li>ABP</li></ul>
+            <details class="project-details">
+              <summary>Planned workflow details</summary>
+              <dl class="case-notes">
+                <div>
+                  <dt>What’s planned</dt>
+                  <dd>A shared workspace for tourism transport reservations, vehicle assignment, and dispatch.</dd>
+                </div>
+                <div>
+                  <dt>Proposed flow</dt>
+                  <dd>Log the booking, check vehicle availability, assign the ride, and pass the confirmed details to dispatch.</dd>
+                </div>
+                <div>
+                  <dt>First release</dt>
+                  <dd>The proposed workflow is being defined before implementation.</dd>
+                </div>
+              </dl>
+            </details>
             <p class="project-links"><a href="https://github.com/YoussefNader1/tourism-transport-platform">Planning repo · Access required <span aria-hidden="true">↗</span></a></p>
           </div>
         </article>

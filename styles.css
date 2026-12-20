@@ -194,10 +194,19 @@ section[id], article[id] { scroll-margin-block-start: 110px; }
 .split-example dl div + div { border-block-start: 1px dashed var(--connector); color: var(--ink); }
 .split-example dd { margin: 0; font-weight: 650; white-space: nowrap; color: var(--accent-hover); }
 
-.demo { width: 100%; margin-block-end: 14px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--example); }
-.demo summary { color: var(--accent); font-size: .9rem; font-weight: 700; cursor: pointer; }
-.demo p { margin-block: 6px 9px; color: var(--muted); font-size: .88rem; line-height: 1.55; }
-.demo video { display: block; width: min(100%, 286px); height: auto; aspect-ratio: 21 / 40; margin-inline: auto; border-radius: 6px; background: var(--panel); }
+.project-grid:has(.project-details[open]) { align-items: start; }
+.project-details { width: 100%; margin-block-end: 14px; padding: 9px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--example); }
+.project-details summary { color: var(--accent); font-size: .92rem; font-weight: 700; cursor: pointer; }
+.case-notes { display: grid; gap: 8px; margin: 10px 0 0; }
+.case-notes div { padding-block-end: 8px; border-block-end: 1px solid var(--line); }
+.case-notes div:last-child { padding-block-end: 0; border-block-end: 0; }
+.case-notes dt { font-size: .88rem; font-weight: 700; }
+.case-notes dd, .case-media figcaption { margin: 3px 0 0; color: var(--muted); font-size: .88rem; line-height: 1.55; }
+.case-media { margin: 12px 0 0; padding-block-start: 10px; border-block-start: 1px solid var(--line); }
+.case-media video, .case-media img { display: block; width: 100%; height: auto; margin-inline: auto; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); }
+.case-media .portrait-media { width: min(100%, 286px); }
+.case-media figcaption { margin-block-start: 7px; }
+.case-media a { color: var(--accent); }
 
 .public-code { display: flex; flex-wrap: wrap; align-items: center; gap: 9px 22px; margin-block-start: 20px; padding-block-start: 13px; border-block-start: 1px solid var(--line); }
 .public-code h3 { font-size: .99rem; }

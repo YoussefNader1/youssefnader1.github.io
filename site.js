@@ -83,6 +83,9 @@ const otherLanguage = new URL(languageSwitch.href);
 function syncLanguageLink() {
   otherLanguage.hash = window.location.hash;
   languageSwitch.href = otherLanguage.href;
+  const project = document.getElementById(window.location.hash.slice(1));
+  const details = project?.classList.contains('project') && project.querySelector('.project-details');
+  if (details) details.open = true;
 }
 
 syncLanguageLink();
