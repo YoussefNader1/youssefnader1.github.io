@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light">
-  <meta name="theme-color" content="#e7eef6">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#e8f1f0">
   <meta name="description" content="ريلاي فريم تعرض حلولًا برمجية لإدارة الأعمال، وتطبيقات تعمل دون إنترنت، ومواقع بالعربية والإنجليزية.">
   <title>ريلاي فريم — برمجيات تواكب عملك</title>
   <link rel="canonical" href="https://youssefnader1.github.io/ar/">
@@ -23,6 +23,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="الصفحة العربية لريلاي فريم وفيها مثال تفاعلي للبيع دون إنترنت.">
   <meta name="twitter:card" content="summary_large_image">
+  <script src="../theme.js"></script>
   <link rel="stylesheet" href="../styles.css">
   <script defer src="../site.js"></script>
 </head>
@@ -31,14 +32,20 @@
   <header class="masthead">
     <div class="shell masthead-inner">
       <a class="brand" href="#top" lang="en" dir="ltr"><span class="brand-mark" aria-hidden="true"></span>Relay<span>frame</span></a>
+      <div class="header-controls">
+        <nav class="language-nav" aria-label="اختيار اللغة">
+          <span lang="ar" aria-current="page">العربية</span>
+          <a href="../" lang="en" hreflang="en" data-language-switch>English</a>
+        </nav>
+        <button class="theme-toggle" type="button" aria-label="الوضع الداكن" aria-pressed="false" title="الوضع الداكن" hidden>
+          <span class="theme-moon" aria-hidden="true">☾</span>
+          <span class="theme-sun" aria-hidden="true">☀</span>
+        </button>
+      </div>
       <nav class="main-nav" aria-label="التنقل الرئيسي">
         <a href="#work">المشاريع</a>
         <a href="#engineering">طريقة العمل</a>
         <a href="#contact">تواصل</a>
-      </nav>
-      <nav class="language-nav" aria-label="اختيار اللغة">
-        <span lang="ar" aria-current="page">العربية</span>
-        <a href="../" lang="en" hreflang="en" data-language-switch>English</a>
       </nav>
     </div>
   </header>
@@ -199,6 +206,14 @@
                 <div><dt>حصة كل شخص</dt><dd>١٢٠ جنيهًا</dd></div>
               </dl>
             </figure>
+            <details class="demo">
+              <summary>شاهد تسجيلًا من التطبيق</summary>
+              <p>تسجيل بالإنجليزية يعرض تقسيم طلب غداء تجريبي وتحديث حالة الدفع لأحد الزملاء.</p>
+              <video controls playsinline preload="none" poster="../assets/lunch-splitter-demo.jpg" aria-label="تسجيل لتطبيق تقسيم الغداء ببيانات تجريبية">
+                <source src="../assets/lunch-splitter-demo.webm" type="video/webm">
+                <a href="../assets/lunch-splitter-demo.webm">افتح التسجيل</a>
+              </video>
+            </details>
             <ul class="stack" aria-label="التقنيات"><li dir="ltr">React Native</li><li dir="ltr">Expo</li><li>تخزين محلي</li></ul>
             <p class="project-links"><a href="https://github.com/YoussefNader1/Food">مستودع <bdi lang="en">Food</bdi> · يتطلب صلاحية <span class="arrow" aria-hidden="true">↗</span></a></p>
           </div>
