@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#141512">
+  <meta name="description" content="NaderStack is Youssef Nader's software engineering portfolio. Explore business platforms, offline-first software, and public web projects.">
+  <title>NaderStack — Software engineering by Youssef Nader</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./site.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>Nader<span>Stack</span></a>
+      <nav aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#engineering">Engineering</a>
+        <a href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="label person"><span></span> Youssef Nader · Software Engineer</p>
+        <h1 id="hero-title">Software that<br><em>keeps up.</em></h1>
+        <p class="hero-intro">I build .NET business platforms, React web apps, and offline tools that keep working when the connection drops.</p>
+        <div class="actions">
+          <a class="button primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <section class="flow" data-connection="offline" aria-labelledby="flow-title">
+        <div class="flow-head">
+          <div>
+            <p class="label">Universal POS · Planned sync</p>
+            <h2 id="flow-title">What if the internet drops?</h2>
+          </div>
+          <div class="connection" role="group" aria-label="Simulate network connection" hidden>
+            <button type="button" data-network="offline" aria-pressed="true">Offline</button>
+            <button type="button" data-network="online" aria-pressed="false">Online</button>
+          </div>
+        </div>
+
+        <ol class="flow-steps">
+          <li>
+            <span class="step-number" aria-hidden="true">01</span>
+            <div><strong>Checkout</strong><small>Save the sale locally in SQLite</small></div>
+            <span class="flow-state">Saved</span>
+          </li>
+          <li>
+            <span class="step-number" aria-hidden="true">02</span>
+            <div><strong>Background sync</strong><small>Send sales when the network returns</small></div>
+            <span class="flow-state" id="sync-state">Queued</span>
+          </li>
+          <li>
+            <span class="step-number" aria-hidden="true">03</span>
+            <div><strong>Back office</strong><small>Report across stores in PostgreSQL</small></div>
+            <span class="flow-state" id="office-state">Waiting</span>
+          </li>
+        </ol>
+        <p class="flow-caption" id="flow-caption" role="status">The sale stays on the register until it can sync. Checkout can continue offline.</p>
+      </section>
+    </section>
+
+    <nav class="solutions shell" aria-label="Explore solutions">
+      <a href="#cgenius"><strong>Business platforms</strong><small>Payroll, attendance, and team workflows</small><span aria-hidden="true">↘</span></a>
+      <a href="#universal-pos"><strong>Offline-first apps</strong><small>Checkout and field work without a connection</small><span aria-hidden="true">↘</span></a>
+      <a href="#egypt-capital-tours"><strong>Bilingual websites</strong><small>Customer-facing sites in English and Arabic</small><span aria-hidden="true">↘</span></a>
+    </nav>
+
+    <section class="work shell" id="work" aria-labelledby="work-title">
+      <header class="section-head">
+        <div>
+          <p class="label">Project portfolio</p>
+          <h2 id="work-title">Work in the real world.</h2>
+        </div>
+        <p>Explore working apps, a live travel website, and plans for future systems.</p>
+      </header>
+
+      <div class="filters" role="group" aria-label="Filter projects" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">All projects</button>
+        <button type="button" data-filter="live" aria-pressed="false">Live site</button>
+        <button type="button" data-filter="application" aria-pressed="false">Applications</button>
+        <button type="button" data-filter="planning" aria-pressed="false">Planning</button>
+      </div>
+      <p class="visually-hidden" id="project-count" role="status"></p>
+
+      <div class="project-grid">
+        <article class="project featured" id="universal-pos" data-stage="application">
+          <a class="shot pos-shot" href="./assets/universal-pos.jpg" aria-label="Open the full-size Universal POS demo screenshot">
+            <img src="./assets/universal-pos.jpg" alt="Universal POS running with sample register data" loading="lazy" decoding="async">
+          </a>
+          <div class="project-body">
+            <p class="status warm">In development · Demo data</p>
+            <h3>Universal POS</h3>
+            <p class="problem"><strong>Problem</strong> A dropped connection should not stop the checkout line.</p>
+            <p>A desktop register for barcode lookup, cash sales, returns, and drawer reports. SQLite keeps sales local. Multi-branch sync is part of the architecture plan.</p>
+            <ul class="stack" aria-label="Technologies"><li>Electron</li><li>React</li><li>.NET</li><li>SQLite</li></ul>
+            <p class="project-links"><a href="https://github.com/YoussefNader1/universal-pos/tree/develop">Development repo · Access required <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+
+        <article class="project featured" id="egypt-capital-tours" data-stage="live">
+          <a class="shot" href="https://egyptcapitaltours.com/" aria-label="Visit the live Egypt Capital Tours website">
+            <img src="./assets/egypt-capital-tours.jpg" alt="The live Egypt Capital Tours homepage, with a view of the Sphinx and navigation for tours and transfers" loading="lazy" decoding="async">
+          </a>
+          <div class="project-body">
+            <p class="status live"><span></span> Live website</p>
+            <h3>Egypt Capital Tours</h3>
+            <p class="problem"><strong>Problem</strong> Travelers need one place to find trips and request a transfer.</p>
+            <p>An English and Arabic website for browsing tour packages, day trips, and private transfers, with a direct ride request flow.</p>
+            <p class="project-links">
+              <a href="https://egyptcapitaltours.com/">Visit live site <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/YoussefNader1/egyptcapitaltours-site">Repo · Access required <span aria-hidden="true">↗</span></a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project" id="cgenius" data-stage="application">
+          <div class="project-body">
+            <p class="status">Company work · Internal platform</p>
+            <h3>CGenius</h3>
+            <p class="problem"><strong>Problem</strong> Staff need one place for time, people, and project work.</p>
+            <p>I contribute to the CGenius.Services backend and CGenius.Web frontend for payroll, attendance, timesheets, and project management at Consultancy Group.</p>
+            <ul class="stack" aria-label="Technologies"><li>ASP.NET Core</li><li>React</li><li>PrimeReact</li></ul>
+            <p class="project-links"><a href="https://cg.com.sa/">Consultancy Group <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+
+        <article class="project" id="high" data-stage="application">
+          <div class="project-body">
+            <p class="status">Web platform · Volunteer operations</p>
+            <h3>HIGH</h3>
+            <p class="problem"><strong>Problem</strong> Volunteer teams need to coordinate service weeks across two languages.</p>
+            <p>A bilingual platform for planning volunteer service weeks in Egypt. HIGH-ABP explores a layered .NET foundation with explicit domain boundaries.</p>
+            <ul class="stack" aria-label="Technologies"><li>ASP.NET Core</li><li>React</li><li>ABP</li></ul>
+            <p class="project-links">
+              <a href="https://github.com/YoussefNader1/HIGH">HIGH repo · Access required <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/YoussefNader1/HIGH-ABP">HIGH-ABP · Access required <span aria-hidden="true">↗</span></a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project" id="high-collect" data-stage="application">
+          <div class="project-body">
+            <p class="status">Mobile app · Offline field work</p>
+            <h3>HIGH Collect</h3>
+            <p class="problem"><strong>Problem</strong> Volunteers need to record field information in places with weak coverage.</p>
+            <p>A standalone mobile app that lets volunteers fill out English and Arabic field forms without a connection.</p>
+            <ul class="stack" aria-label="Technologies"><li>React Native</li><li>Expo</li></ul>
+            <p class="project-links"><a href="https://github.com/YoussefNader1/HIGH-Mobile">HIGH-Mobile · Access required <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+
+        <article class="project lunch" id="lunch-splitter" data-stage="application">
+          <div class="project-body">
+            <p class="status">Mobile app · Office lunch</p>
+            <h3>Lunch Splitter</h3>
+            <p class="problem"><strong>Problem</strong> Group orders leave someone chasing payments and doing the math.</p>
+            <p>Collect everyone’s order, calculate each person’s share, and track who has paid. Orders stay on the phone and individual shares can be sent through WhatsApp.</p>
+            <figure class="split-example">
+              <figcaption class="label">Example split</figcaption>
+              <dl>
+                <div><dt>3 equal orders</dt><dd>EGP 360</dd></div>
+                <div><dt>Each person pays</dt><dd>EGP 120</dd></div>
+              </dl>
+            </figure>
+            <ul class="stack" aria-label="Technologies"><li>React Native</li><li>Expo</li><li>Local storage</li></ul>
+            <p class="project-links"><a href="https://github.com/YoussefNader1/Food">Food repo · Access required <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+
+        <article class="project planning-project" id="tourism-transport" data-stage="planning">
+          <div class="project-body">
+            <p class="status warm">In planning · Transport operations</p>
+            <h3>Tourism Transport Platform</h3>
+            <p class="problem"><strong>Problem</strong> Dispatchers need to match bookings with available vehicles.</p>
+            <p>A planned reservation and dispatch platform for tourism transport, covering booking, vehicle assignment, and dispatch workflows.</p>
+            <ul class="stack" aria-label="Planned technologies"><li>.NET</li><li>ABP</li></ul>
+            <p class="project-links"><a href="https://github.com/YoussefNader1/tourism-transport-platform">Planning repo · Access required <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+      </div>
+
+      <div class="public-code">
+        <h3>Public code</h3>
+        <ul>
+          <li><a href="https://github.com/YoussefNader1/Problem-Corner">Problem Corner <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/YoussefNader1/Airline-Price-Prediction">Airline Price Prediction <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/YoussefNader1/Signature-Object-Detection">Signature Object Detection <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="engineering shell" id="engineering" aria-labelledby="engineering-title">
+      <header class="section-head">
+        <div>
+          <p class="label">Engineering approach</p>
+          <h2 id="engineering-title">Build for growth.</h2>
+        </div>
+      </header>
+      <div class="principles">
+        <article>
+          <h3>Separate the work.</h3>
+          <p>Keep payroll, attendance, and project workflows in clear modules with explicit API boundaries.</p>
+        </article>
+        <article>
+          <h3>Keep the work moving.</h3>
+          <p>Save sales and field forms locally when the network is unreliable. Put synchronization in the background.</p>
+        </article>
+        <article>
+          <h3>Test the workflows.</h3>
+          <p>Use xUnit for backend behavior, Vitest for web interfaces, and end-to-end checks for register flows.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact shell" id="contact" aria-labelledby="contact-title">
+      <div class="contact-inner">
+        <div>
+          <p class="label">Contact</p>
+          <h2 id="contact-title">Let’s talk software.</h2>
+          <p>I can adapt workflows, reports, integrations, and bilingual interfaces to your needs. Tell me what you use today and what you want to change.</p>
+        </div>
+        <div class="actions">
+          <a class="button primary" href="mailto:youssefnadermichel@gmail.com?subject=NaderStack%20project%20discussion">Discuss a customization <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="https://www.linkedin.com/in/youssef-nader-958350215/">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <p>NaderStack · Youssef Nader</p>
+    <a href="https://github.com/YoussefNader1">GitHub <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>
