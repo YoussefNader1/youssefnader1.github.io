@@ -7,6 +7,17 @@
   <meta name="theme-color" content="#141512">
   <meta name="description" content="Relayframe showcases practical software engineering for business operations. Explore business platforms, offline-first software, and public web projects.">
   <title>Relayframe — Software that keeps up</title>
+  <link rel="canonical" href="https://youssefnader1.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Relayframe">
+  <meta property="og:title" content="Relayframe — Software that keeps up">
+  <meta property="og:description" content="Explore real business platforms, offline-first apps, and bilingual websites. See what each project solves and discuss what you would change.">
+  <meta property="og:url" content="https://youssefnader1.github.io/">
+  <meta property="og:image" content="https://youssefnader1.github.io/assets/relayframe-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Relayframe homepage with the interactive Universal POS offline checkout example.">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="./styles.css">
   <script defer src="./site.js"></script>
 </head>
@@ -28,10 +39,10 @@
       <div class="hero-copy">
         <p class="label person"><span></span> Software engineering · Cairo, Egypt</p>
         <h1 id="hero-title">Software that<br><em>keeps up.</em></h1>
-        <p class="hero-intro">I build .NET business platforms, React web apps, and offline tools that keep working when the connection drops.</p>
+        <p class="hero-intro">Custom business platforms, offline-first apps, and bilingual websites for teams that run stores, coordinate field work, or serve customers online.</p>
         <div class="actions">
-          <a class="button primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
-          <a class="button secondary" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+          <a class="button primary" href="#work">See project examples <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="#contact">Discuss your workflow <span aria-hidden="true">↗</span></a>
         </div>
       </div>
 
@@ -80,7 +91,7 @@
           <p class="label">Project portfolio</p>
           <h2 id="work-title">Work in the real world.</h2>
         </div>
-        <p>Explore working apps, a live travel website, and plans for future systems.</p>
+        <p>See the problem each project tackles, how it works, and what you can explore today.</p>
       </header>
 
       <div class="filters" role="group" aria-label="Filter projects" hidden>
@@ -99,10 +110,11 @@
           <div class="project-body">
             <p class="status warm">In development · Demo data</p>
             <h3>Universal POS</h3>
-            <p class="problem"><strong>Problem</strong> A dropped connection should not stop the checkout line.</p>
+            <p class="problem"><strong>Problem</strong> Connection drops can stall checkout.</p>
             <p>A desktop register for barcode lookup, cash sales, returns, and drawer reports. SQLite keeps sales local. Multi-branch sync is part of the architecture plan.</p>
             <ul class="stack" aria-label="Technologies"><li>Electron</li><li>React</li><li>.NET</li><li>SQLite</li></ul>
-            <p class="project-links"><a href="https://github.com/YoussefNader1/universal-pos/tree/develop">Development repo · Access required <span aria-hidden="true">↗</span></a></p>
+            <p class="project-links"><a href="./assets/universal-pos.jpg">View register screenshot <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/YoussefNader1/universal-pos/tree/develop">Development repo · Access required <span aria-hidden="true">↗</span></a></p>
           </div>
         </article>
 
@@ -224,14 +236,19 @@
     <section class="contact shell" id="contact" aria-labelledby="contact-title">
       <div class="contact-inner">
         <div>
-          <p class="label">Contact</p>
-          <h2 id="contact-title">Let’s talk software.</h2>
-          <p>I can adapt workflows, reports, integrations, and bilingual interfaces to your needs. Tell me what you use today and what you want to change.</p>
+          <p class="label">Custom software</p>
+          <h2 id="contact-title">Make it fit your workflow.</h2>
+          <p>Adapt screens, rules, reports, integrations, or language support around the way your team works.</p>
+          <div class="actions">
+            <a class="button primary" href="mailto:youssefnadermichel@gmail.com?subject=Relayframe%20project%20discussion&amp;body=What%20workflow%20would%20you%20like%20to%20improve%3F%0D%0A%0D%0AWhat%20tools%20do%20you%20use%20today%3F%0D%0A%0D%0AWhat%20would%20a%20good%20result%20look%20like%3F%0D%0A">Discuss a customization <span aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="https://www.linkedin.com/in/youssef-nader-958350215/">LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
-        <div class="actions">
-          <a class="button primary" href="mailto:youssefnadermichel@gmail.com?subject=Relayframe%20project%20discussion">Discuss a customization <span aria-hidden="true">↗</span></a>
-          <a class="button secondary" href="https://www.linkedin.com/in/youssef-nader-958350215/">LinkedIn <span aria-hidden="true">↗</span></a>
-        </div>
+        <ol class="customization" aria-label="How customization works">
+          <li><strong>Map the workflow</strong><small>Share the current tools, the bottleneck, and who uses them.</small></li>
+          <li><strong>Agree on the first change</strong><small>Pick the screens, rules, or integrations that matter first.</small></li>
+          <li><strong>Build and validate</strong><small>Test the change with examples from the actual workflow.</small></li>
+        </ol>
       </div>
     </section>
   </main>

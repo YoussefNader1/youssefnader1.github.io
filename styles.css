@@ -130,7 +130,12 @@ section[id], article[id] { scroll-margin-top: 100px; }
 .contact { padding-bottom: 46px; }
 .contact-inner { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: clamp(23px, 5vw, 53px); border: 1px solid #695632; border-radius: 14px; background: radial-gradient(ellipse at 100% 0%, #3e311b, #1d1e17 73%); }
 .contact-inner h2 + p { margin-top: 9px; max-width: 425px; color: var(--muted); line-height: 1.55; }
-.contact-inner .actions { flex: none; }
+.contact-inner .actions { margin-top: 22px; }
+.customization { list-style: none; counter-reset: steps; display: grid; gap: 13px; padding: 0; max-width: 420px; }
+.customization li { position: relative; counter-increment: steps; padding: 0 0 11px 38px; border-bottom: 1px solid #5d5133; }
+.customization li::before { position: absolute; left: 0; top: 2px; content: "0" counter(steps); color: var(--accent); font: 500 .77rem/1.5 var(--mono); }
+.customization strong, .customization small { display: block; }
+.customization small { margin-top: 3px; color: var(--muted); line-height: 1.45; }
 .footer { display: flex; justify-content: space-between; gap: 10px; padding-block: 8px 30px; color: var(--muted); font: 400 .78rem/1.5 var(--mono); }
 .footer a { text-decoration: none; }
 .footer a:hover { color: var(--accent); }
@@ -155,7 +160,6 @@ section[id], article[id] { scroll-margin-top: 100px; }
   .hero .actions { margin-top: 25px; }
   .section-head { display: grid; gap: 10px; }
   .project-grid, .principles { grid-template-columns: 1fr; }
-  .contact-inner .actions { flex: auto; }
 }
 
 @media (max-width: 360px) {
